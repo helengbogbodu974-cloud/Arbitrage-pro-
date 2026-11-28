@@ -1,0 +1,6 @@
+{
+  "name": "ARBITRAGE PRO",
+  "description": "Real-time decentralized exchange arbitrage scanner, live multi-chain wallet monitor, and paper-trading execution terminal across Solana, Bitcoin, Ethereum, BNB Smart Chain, and Polygon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
